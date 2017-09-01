@@ -1,0 +1,22 @@
+# stake-units
+
+A list of units for the LU stake/district*
+
+```
+{'areaUnitNo': 790206,
+  'branch': False,
+  'district': False,
+  'mission': False,
+  'newPhotoCount': 0,
+  'stake': True,
+  'stakeName': 'Example Oz Stake',
+  'stakeUnitNo': number,
+  'userHasStakeAdminRights': False,
+  'userHasWardAdminRights': True,
+  'userHasWardCalling': True,
+  'userHasWardPhotoAdminRights': True,
+  'usersHomeWard': True,
+  'ward': True,
+  'wardName': 'Example 1st Ward',
+  'wardUnitNo': number}
+```
