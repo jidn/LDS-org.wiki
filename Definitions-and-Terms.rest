@@ -1,0 +1,5 @@
+Definitions and Terms
+=========================
+
+SU
+    Signed in user.  The person represented by the username and password credentials used to log in.
