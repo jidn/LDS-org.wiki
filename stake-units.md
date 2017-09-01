@@ -1,6 +1,6 @@
 # stake-units
 
-A list of units for the LU stake/district*
+A list of units for the [SU](Definitions and Terms) stake/district*
 
 ```
 {'areaUnitNo': 790206,
