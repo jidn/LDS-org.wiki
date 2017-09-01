@@ -1,0 +1,39 @@
+income-expenses-detail
+============================
+
+Endpoint
+    income-expenses-detail
+    https://www.lds.org/finance/income-expenses-details?fromDate={}&toDate={}&internalAccountId={}
+Parameters:
+    fromDate YYYY-MM-DD
+    toDate   YYYY-MM-DD
+    internalAccountId number
+
+It is missing the memo area.
+```
+{'amount': -500,
+  'description': 'Person Name',
+  'financialTypeId': 202,
+  'postedDate': '2017-06-27',
+  'referenceNum': '7182',
+  'subcategory': {'catSortOrder': 2,
+                  'category': 'Fast Offerings',
+                  'categoryId': 2,
+                  'subcatSortOrder': 5,
+                  'subcategory': 'Other - Fast Offerings Expenditures',
+                  'subcategoryId': 7},
+  'transactionDate': '2017-06-27',
+  'transactionId': 88362987,
+  'type': 'EXPENSE',
+  'zeroBalanceTransaction': False},
+```
+
+Fast Offering Expenditure
+type
+    'EXPENSE'
+amount
+    negative number
+description
+    Recipients Name
+referenceNum
+    check number
