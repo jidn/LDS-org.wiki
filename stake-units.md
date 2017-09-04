@@ -21,4 +21,4 @@ A list of units for the [SU](Definitions and Terms) stake/district*
   'wardUnitNo': number}
 ```
 
-* can someone verify with example?
+* can someone verify with a district example?
