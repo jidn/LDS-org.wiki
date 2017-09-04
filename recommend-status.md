@@ -1,4 +1,4 @@
-```json
+```
 {'actualAge': Number,
   'actualAgeInMonths': Number,
   'age': Number,
