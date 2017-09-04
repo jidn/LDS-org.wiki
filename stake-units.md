@@ -1,6 +1,7 @@
 # stake-units
 
 A list of units for the [SU](Definitions and Terms) stake/district*
+This example is for my home ward where I am the ward clerk, thus my 'userHasWardAdminRights' and 'userHasWardPhotoAdminRights'
 
 ```
 {'areaUnitNo': 790206,
